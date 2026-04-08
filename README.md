@@ -5,37 +5,66 @@ A high-performance, polished, and responsive React/Next.js component inspired by
 ---
 
 ## 🚀 Live Links
-* **Live Demo:** [INSERT_YOUR_VERCEL_URL_HERE]
+* **Live Demo:** https://tuf-calendar-eight.vercel.app  
+* **GitHub Repository:** https://github.com/Satyamsingh-8888/TUF-calendar  
 
 ---
 
 ## ✨ Stand-Out Features (Creative Liberty)
+
 To showcase my product sense and technical depth, I went beyond the baseline requirements:
 
-* **🎨 Seasonal Theme Switching:** The UI and Hero Image dynamically update based on the selected month, providing a unique "theme" for every season.
-* **🎬 Professional Animations:** Utilized **Framer Motion** for smooth "flipping" transitions and fade effects when navigating months.
-* **🚩 Smart Holiday Markers:** Integrated a holiday logic layer that marks significant dates with interactive tooltips.
-* **💾 Persistent Memory:** Integrated `localStorage` to ensure that user notes and memos are preserved even after a page refresh.
+* 🎨 **Seasonal Theme Switching:** The UI and Hero Image dynamically update based on the selected month.
+* 🎬 **Professional Animations:** Smooth transitions and interactions using Framer Motion.
+* 🚩 **Smart Holiday Markers:** Highlights important dates with interactive tooltips.
+* 💾 **Persistent Memory:** Notes are stored using `localStorage` and persist after refresh.
 
 ---
 
-## 🛠️ Tech Stack & Engineering Choices
-* **Next.js 15 (App Router):** Chosen for its superior routing and performance capabilities.
-* **Tailwind CSS:** Used for rapid, "mobile-first" responsive styling and clean visual hierarchy.
-* **date-fns:** Employed for robust and bug-free date manipulation and range logic.
-* **Lucide React:** For consistent and lightweight iconography.
-* **Framer Motion:** To provide a premium, "app-like" interactive feel.
+## 🧩 Core Features
+
+* 📅 **Wall Calendar UI:** Clean layout with hero image + structured calendar grid.
+* 🔄 **Day Range Selection:** Select start and end dates with proper highlighting.
+* 📝 **Notes Section:** Add notes for selected dates or general monthly notes.
+* 📱 **Fully Responsive:** Works seamlessly across desktop and mobile devices.
 
 ---
 
-## 📱 Fully Responsive Design
-* **Desktop:** Features a sophisticated side-by-side layout (Image/Notes vs. Calendar Grid).
-* **Mobile:** Gracefully collapses into a vertical stack, maintaining large touch targets for date selection on mobile devices.
+## 🛠️ Tech Stack
+
+* **Next.js 15 (App Router)**
+* **Tailwind CSS**
+* **date-fns**
+* **Lucide React**
+* **Framer Motion**
+
+---
+
+## 📱 Responsive Design
+
+* **Desktop:** Side-by-side layout (Hero Image + Notes + Calendar)
+* **Mobile:** Stacked layout with touch-friendly UI
 
 ---
 
 ## ⚙️ Installation & Setup
 
-1. **Clone the Project:**
+1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_GITHUB_USERNAME/my-calendar.git](https://github.com/YOUR_GITHUB_USERNAME/my-calendar.git)
+   git clone https://github.com/Satyamsingh-8888/TUF-calendar.git
+
+2. Navigate to project folder:
+   ```bash
+    cd TUF-calendar
+
+3. Install dependencies:
+   ```bash
+   npm install
+
+4. Run the project locally:
+   ```bash
+   npm run dev
+
+5. Open in browser:
+   ```bash
+   http://localhost:3000
